@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sun-Filled Apartment in Fort Greene — iBEC Living</title>
+  <meta name="description" content="1-bedroom apartment at 670 Fulton Street, Apt 3R in Fort Greene, Brooklyn. $2,550/month. No fee. iBEC Building Corporation.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages/apartment-detail.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       HEADER
+       ============================================================ -->
+  <header class="site-header" role="banner">
+    <div class="site-header__inner">
+
+      <a href="index.html" class="site-header__logo" aria-label="iBEC Living — home">
+        <img src="assets/images/logo.png" alt="iBEC Living logo" class="site-logo-img">
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <button
+          class="site-nav__toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-nav-list"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="site-nav__list" id="primary-nav-list" role="list">
+          <li><a href="listings.html"      class="site-nav__link" aria-current="page">Apartments</a></li>
+          <li><a href="our-buildings.html" class="site-nav__link">Our Buildings</a></li>
+          <li><a href="application.html"   class="site-nav__link">Application</a></li>
+          <li><a href="contact.html"       class="site-nav__link">Contact</a></li>
+          <li><a href="#"                  class="site-nav__link site-nav__link--cta">Make a Payment</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ============================================================
+         TITLE BAR — apartment name + price
+         ============================================================ -->
+    <section class="apt-title-bar">
+      <div class="apt-title-bar__inner">
+        <h1 class="apt-title-bar__heading">Sun-Filled Apartment in Fort Greene</h1>
+        <div class="apt-title-bar__price">$2550 p/m</div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PHOTO GALLERY — 1 large + 2×2 thumbnails
+         ============================================================ -->
+    <section class="apt-gallery" aria-label="Apartment photos">
+      <div class="apt-gallery__inner">
+        <div class="apt-gallery__grid" data-lightbox-gallery="apt-photos">
+
+          <!-- Main large photo (spans 2 rows) -->
+          <div class="apt-gallery__main">
+            <img src="assets/images/apt-detail/photo-main.png" alt="Apartment living area" class="apt-gallery__img">
+          </div>
+
+          <!-- 2×2 thumbnails — auto-placed into cols 2 & 3 -->
+          <div class="apt-gallery__thumb">
+            <img src="assets/images/apt-detail/photo-thumb-1.png" alt="Apartment kitchen" class="apt-gallery__img">
+          </div>
+          <div class="apt-gallery__thumb">
+            <img src="assets/images/apt-detail/photo-thumb-2.png" alt="Apartment bedroom" class="apt-gallery__img">
+          </div>
+          <div class="apt-gallery__thumb">
+            <img src="assets/images/apt-detail/photo-thumb-3.png" alt="Apartment bathroom" class="apt-gallery__img">
+          </div>
+          <div class="apt-gallery__thumb apt-gallery__thumb--last">
+            <img src="assets/images/apt-detail/photo-thumb-4.png" alt="Apartment detail" class="apt-gallery__img">
+            <a href="#" class="apt-gallery__show-all" data-lightbox-open="apt-photos" aria-label="Show all photos">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="4" height="4" fill="#929497"/>
+                <rect x="6" width="4" height="4" fill="#929497"/>
+                <rect x="12" width="4" height="4" fill="#929497"/>
+                <rect y="6" width="4" height="4" fill="#929497"/>
+                <rect x="6" y="6" width="4" height="4" fill="#929497"/>
+                <rect x="12" y="6" width="4" height="4" fill="#929497"/>
+                <rect y="12" width="4" height="4" fill="#929497"/>
+                <rect x="6" y="12" width="4" height="4" fill="#929497"/>
+                <rect x="12" y="12" width="4" height="4" fill="#929497"/>
+              </svg>
+              Show all photos
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PHOTO LIGHTBOX — full-page overlay, opened via "Show all
+         photos" or by clicking any gallery image.
+         Generic component (assets/css/components.css .lightbox*) —
+         reuse on any page by repeating this markup + the script
+         below and adding data-lightbox-gallery to that page's image
+         container.
+         Figma: node 17:14178 (page 4)
+         ============================================================ -->
+    <div class="lightbox" id="apt-lightbox" data-lightbox-id="apt-photos" role="dialog" aria-modal="true" aria-label="Photo gallery" aria-hidden="true">
+      <div class="lightbox__bar">
+        <p class="lightbox__counter">
+          <span class="lightbox__counter-current">1</span> of <span class="lightbox__counter-total">1</span>
+        </p>
+        <button type="button" class="lightbox__close" aria-label="Close gallery">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M23.7812 19.2812L16.5002 12.0002L23.7812 4.7192C23.9207 4.57797 23.9989 4.38746 23.9989 4.18895C23.9989 3.99043 23.9207 3.79992 23.7812 3.6587L20.3417 0.219197C20.2011 0.0785933 20.0103 -0.000393227 19.8114 -0.000393227C19.6126 -0.000393227 19.4218 0.0785933 19.2812 0.219197L12.0002 7.5002L4.7192 0.219197C4.57855 0.0785933 4.38782 -0.000393227 4.18895 -0.000393227C3.99007 -0.000393227 3.79934 0.0785933 3.6587 0.219197L0.219197 3.6587C0.0785933 3.79934 -0.000393227 3.99007 -0.000393227 4.18895C-0.000393227 4.38782 0.0785933 4.57855 0.219197 4.7192L7.5002 12.0002L0.219197 19.2812C0.0785933 19.4218 -0.000393227 19.6126 -0.000393227 19.8114C-0.000393227 20.0103 0.0785933 20.2011 0.219197 20.3417L3.6587 23.7812C3.79934 23.9218 3.99007 24.0008 4.18895 24.0008C4.38782 24.0008 4.57855 23.9218 4.7192 23.7812L12.0002 16.5002L19.2812 23.7812C19.4218 23.9218 19.6126 24.0008 19.8114 24.0008C20.0103 24.0008 20.2011 23.9218 20.3417 23.7812L23.7812 20.3417C23.9218 20.2011 24.0008 20.0103 24.0008 19.8114C24.0008 19.6126 23.9218 19.4218 23.7812 19.2812Z" fill="#929497"/>
+          </svg>
+        </button>
+      </div>
+      <div class="lightbox__stage">
+        <button type="button" class="lightbox__nav lightbox__nav--prev" aria-label="Previous photo">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M23 12H1M7 7L1 12L7 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <img src="" alt="" class="lightbox__image" id="apt-lightbox-image">
+        <button type="button" class="lightbox__nav lightbox__nav--next" aria-label="Next photo">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M1 12H23M17 7L23 12L17 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         BODY — main content column + sidebar
+         ============================================================ -->
+    <div class="apt-body">
+      <div class="apt-body__inner">
+
+        <!-- ── MAIN COLUMN ─────────────────────────────────────── -->
+        <div class="apt-main">
+
+          <!-- Info bar: address + stats -->
+          <div class="apt-info">
+            <div class="apt-info__address-block">
+              <p class="apt-info__street">670 Fulton Street, Apt 3R</p>
+              <p class="apt-info__neighborhood">Fort Greene</p>
+            </div>
+
+            <div class="apt-stats" aria-label="Apartment stats">
+              <span class="apt-stat">
+                <img src="assets/images/icons/icon-area.svg" alt="" width="17" height="17" aria-hidden="true">
+                1450 Sq Ft
+              </span>
+              <span class="apt-stat">
+                <img src="assets/images/icons/icon-bed.svg" alt="" width="17" height="11" aria-hidden="true">
+                2
+              </span>
+              <span class="apt-stat">
+                <img src="assets/images/icons/icon-bath.svg" alt="" width="19" height="14" aria-hidden="true">
+                2
+              </span>
+            </div>
+          </div>
+
+          <!-- Description -->
+          <p class="apt-description">
+            This is a description about the apartment. Lorem ipsum dolor sit amet, consectetuer
+            adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam
+            erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper
+            suscipit lobortis nisl ut aliquip ex ea commodo consequat.
+          </p>
+
+          <!-- Amenities checklist -->
+          <ul class="apt-amenities" aria-label="Apartment amenities">
+            <li class="apt-amenities__item">
+              <img src="assets/images/icons/icon-amenity-x.png" alt="Not included" class="apt-amenities__icon">
+              Guarantors Accepted
+            </li>
+            <li class="apt-amenities__item">
+              <img src="assets/images/icons/icon-amenity-x.png" alt="Not included" class="apt-amenities__icon">
+              Balcony
+            </li>
+            <li class="apt-amenities__item">
+              <img src="assets/images/icons/icon-amenity-x.png" alt="Not included" class="apt-amenities__icon">
+              New Appliances
+            </li>
+            <li class="apt-amenities__item">
+              <img src="assets/images/icons/icon-amenity-check.png" alt="Included" class="apt-amenities__icon">
+              Hardwood Floors
+            </li>
+            <li class="apt-amenities__item">
+              <img src="assets/images/icons/icon-amenity-check.png" alt="Included" class="apt-amenities__icon">
+              Stainless Steel Appliances
+            </li>
+            <li class="apt-amenities__item">
+              <img src="assets/images/icons/icon-amenity-check.png" alt="Included" class="apt-amenities__icon">
+              Dishwasher
+            </li>
+            <li class="apt-amenities__item">
+              <img src="assets/images/icons/icon-amenity-x.png" alt="Not included" class="apt-amenities__icon">
+              Storage Available
+            </li>
+            <li class="apt-amenities__item">
+              <img src="assets/images/icons/icon-amenity-check.png" alt="Included" class="apt-amenities__icon">
+              Granite Counter Top
+            </li>
+            <li class="apt-amenities__item">
+              <img src="assets/images/icons/icon-amenity-check.png" alt="Included" class="apt-amenities__icon">
+              Microwave
+            </li>
+          </ul>
+
+          <!-- Video Tour -->
+          <section class="apt-section">
+            <div class="apt-section__head">
+              <h2 class="section-heading section-heading--red">Video Tour</h2>
+              <div class="divider apt-section__divider"></div>
+            </div>
+            <img src="assets/images/apt-detail/video-thumb.png" alt="Video tour of the apartment" class="apt-video-img">
+          </section>
+
+          <!-- Building Features -->
+          <section class="apt-section">
+            <div class="apt-section__head">
+              <h2 class="section-heading section-heading--red">Building's Features</h2>
+              <div class="divider apt-section__divider"></div>
+            </div>
+            <ul class="apt-features" aria-label="Building features">
+              <li class="apt-features__item">
+                <img src="assets/images/icons/icon-pets.png" alt="" aria-hidden="true" class="apt-feature-icon">
+                Pets Allowed
+              </li>
+              <li class="apt-features__item">
+                <img src="assets/images/icons/icon-cats.png" alt="" aria-hidden="true" class="apt-feature-icon">
+                Cats Allowed
+              </li>
+              <li class="apt-features__item">
+                <img src="assets/images/icons/icon-super.png" alt="" aria-hidden="true" class="apt-feature-icon">
+                Live-in Super
+              </li>
+            </ul>
+          </section>
+
+          <!-- The Neighborhood -->
+          <section class="apt-section apt-section--last">
+            <div class="apt-section__head">
+              <h2 class="section-heading section-heading--red">The Neighborhood</h2>
+              <div class="divider apt-section__divider"></div>
+            </div>
+            <div class="apt-neighborhood">
+              <p>
+                670 Fulton street is located in the heart of Fort Greene, one of Brooklyn&rsquo;s
+                most beautiful and historic neighborhoods. Surrounding by the building, you will
+                find delicious and diverse restaurants as well as a variety of shops.
+              </p>
+              <p class="apt-neighborhood__transit-label">Nearby Transit:</p>
+              <p>G at Fulton St, 1 min.</p>
+              <p>A, C at Lafayette Ave, 2 min.</p>
+              <p>B, Q at Atlantic Ave, 4 min.</p>
+              <p>2, 3, 4, 5 at Atlantic Ave, 4 min.</p>
+              <p>D, N, R at Atlantic Av &ndash; Pacific St, 6 min.</p>
+              <p>2, 3, 4, 5 at Nevins St, 7 min.</p>
+            </div>
+          </section>
+
+        </div><!-- /.apt-main -->
+
+        <!-- ── SIDEBAR ──────────────────────────────────────────── -->
+        <aside class="apt-sidebar" aria-label="Apply and contact">
+
+          <!-- Map -->
+          <div class="apt-map-wrap">
+            <img src="assets/images/apt-detail/map.png" alt="Neighborhood map for 670 Fulton Street" class="apt-map-img">
+            <img src="assets/images/apt-detail/map-pin.png" alt="" class="apt-map-pin" aria-hidden="true">
+          </div>
+
+          <!-- Application card -->
+          <div class="apt-sidebar__card">
+            <h3 class="apt-sidebar__card-title">Application Form</h3>
+            <p class="apt-sidebar__card-text">
+              Apply here to see if you are eligible for this apartment. A fee of $20 will be
+              charged per application. Note that each applicant will need to submit a separate
+              application.
+            </p>
+            <a href="application.html" class="btn apt-sidebar__apply-btn">Apply</a>
+          </div>
+
+          <!-- Contact form -->
+          <div class="apt-sidebar__contact">
+            <h3 class="apt-sidebar__contact-title">Contact Information</h3>
+            <div class="divider apt-sidebar__contact-divider"></div>
+            <form class="apt-contact-form" action="#" novalidate>
+              <input class="form-input apt-contact-form__field" type="text" id="sid-name" name="name" placeholder="Name" autocomplete="name">
+              <input class="form-input apt-contact-form__field" type="email" id="sid-email" name="email" placeholder="email" autocomplete="email">
+              <input class="form-input apt-contact-form__field" type="text" id="sid-subject" name="subject" placeholder="Subject">
+              <textarea class="form-textarea apt-contact-form__field" id="sid-message" name="message" placeholder="Message"></textarea>
+              <button type="submit" class="btn apt-contact-form__submit">Send Message</button>
+            </form>
+          </div><!-- /.apt-sidebar__contact -->
+
+        </aside><!-- /.apt-sidebar -->
+
+      </div><!-- /.apt-body__inner -->
+    </div><!-- /.apt-body -->
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="site-footer" role="contentinfo">
+
+    <div class="site-footer__body">
+
+      <!-- Column 1: Logo + Company blurb -->
+      <div class="site-footer__col">
+        <a href="index.html" class="site-footer__logo-wrap" aria-label="iBEC Living home">
+          <img src="assets/images/logo.png" alt="iBEC Living logo" class="site-logo-img">
+        </a>
+        <p class="site-footer__blurb">
+          IBEC Building Corporation is a development and management company that has market rate
+          housing within the New York City area. Since its inception in 1982, IBEC has maintained
+          &lsquo;a hands on approach&rsquo; to the management of its buildings.
+        </p>
+      </div>
+
+      <!-- Column 2: Contact -->
+      <div class="site-footer__col">
+        <h3 class="site-footer__col-heading">Contact</h3>
+
+        <div class="site-footer__contact-entry">
+          <p class="site-footer__contact-city">MANHATTAN</p>
+          <p class="site-footer__contact-details">
+            90 Broad Street, Suite 2003<br>
+            New York, NY 10004<br>
+            212-747-0214
+          </p>
+        </div>
+
+        <div class="site-footer__contact-entry">
+          <p class="site-footer__contact-city">BROOKLYN</p>
+          <p class="site-footer__contact-details">
+            455 1st Street, 2nd Floor<br>
+            Brooklyn, NY 11215<br>
+            718-369-2145
+          </p>
+        </div>
+
+        <div class="site-footer__contact-entry">
+          <a href="mailto:renewals@ibecliving.com" class="site-footer__contact-details">renewals@ibecliving.com</a>
+        </div>
+      </div>
+
+      <!-- Column 3: Helpful Links -->
+      <div class="site-footer__col">
+        <h3 class="site-footer__col-heading">Helpful Links</h3>
+        <ul class="site-footer__links" role="list">
+          <li><a href="listings.html"    class="site-footer__link">All Apartments Available</a></li>
+          <li><a href="application.html" class="site-footer__link">Application</a></li>
+          <li><a href="#"               class="site-footer__link">Facebook</a></li>
+          <li><a href="#"               class="site-footer__link">X</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Information -->
+      <div class="site-footer__col">
+        <h3 class="site-footer__col-heading">Information</h3>
+        <ul class="site-footer__links" role="list">
+          <li><a href="our-buildings.html"  class="site-footer__link">Our Buildings</a></li>
+          <li><a href="index.html"          class="site-footer__link">Home / About Us</a></li>
+          <li><a href="terms.html"          class="site-footer__link">Terms of Use</a></li>
+          <li><a href="privacy-policy.html" class="site-footer__link">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+    </div><!-- /.site-footer__body -->
+
+    <div class="site-footer__bar">
+      <p class="site-footer__copyright">
+        &copy; 2026 IBEC Building Corporation, All Rights Reserved
+      </p>
+    </div>
+
+  </footer><!-- /.site-footer -->
+
+
+  <!-- ============================================================
+       MOBILE NAV TOGGLE
+       ============================================================ -->
+  <script>
+    (function () {
+      var toggle = document.querySelector('.site-nav__toggle');
+      var list   = document.querySelector('.site-nav__list');
+      if (!toggle || !list) return;
+
+      toggle.addEventListener('click', function () {
+        var expanded = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!expanded));
+        list.classList.toggle('is-open', !expanded);
+        document.body.style.overflow = expanded ? '' : 'hidden';
+      });
+
+      list.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          toggle.setAttribute('aria-expanded', 'false');
+          list.classList.remove('is-open');
+          document.body.style.overflow = '';
+        });
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && list.classList.contains('is-open')) {
+          toggle.setAttribute('aria-expanded', 'false');
+          list.classList.remove('is-open');
+          document.body.style.overflow = '';
+          toggle.focus();
+        }
+      });
+    }());
+  </script>
+
+  <!-- ============================================================
+       PHOTO LIGHTBOX
+       Generic, data-attribute driven — reusable on any page.
+       Wire-up:
+         1. Wrap a gallery's <img> elements in an element with
+            data-lightbox-gallery="<group-id>".
+         2. Add a .lightbox element (see markup above) with
+            data-lightbox-id="<group-id>" matching the group.
+         3. Any element with data-lightbox-open="<group-id>" opens
+            that gallery at photo 1; clicking a gallery image opens
+            it at that image's position.
+       ============================================================ -->
+  <script>
+    (function () {
+      var lightboxes = document.querySelectorAll('.lightbox');
+      if (!lightboxes.length) return;
+
+      lightboxes.forEach(function (lightbox) {
+        var groupId = lightbox.getAttribute('data-lightbox-id');
+        var gallery = document.querySelector('[data-lightbox-gallery="' + groupId + '"]');
+        if (!gallery) return;
+
+        var image          = lightbox.querySelector('.lightbox__image');
+        var counterCurrent = lightbox.querySelector('.lightbox__counter-current');
+        var counterTotal   = lightbox.querySelector('.lightbox__counter-total');
+        var closeBtn       = lightbox.querySelector('.lightbox__close');
+        var prevBtn        = lightbox.querySelector('.lightbox__nav--prev');
+        var nextBtn        = lightbox.querySelector('.lightbox__nav--next');
+
+        var photos = Array.prototype.map.call(gallery.querySelectorAll('img'), function (img) {
+          return { src: img.currentSrc || img.src, alt: img.alt };
+        });
+        if (!photos.length) return;
+
+        var currentIndex = 0;
+        var lastFocused = null;
+
+        function show(index) {
+          currentIndex = (index + photos.length) % photos.length;
+          image.src = photos[currentIndex].src;
+          image.alt = photos[currentIndex].alt;
+          counterCurrent.textContent = currentIndex + 1;
+          counterTotal.textContent = photos.length;
+        }
+
+        function open(startIndex) {
+          lastFocused = document.activeElement;
+          show(startIndex || 0);
+          lightbox.classList.add('is-open');
+          lightbox.setAttribute('aria-hidden', 'false');
+          document.body.style.overflow = 'hidden';
+          closeBtn.focus();
+        }
+
+        function close() {
+          lightbox.classList.remove('is-open');
+          lightbox.setAttribute('aria-hidden', 'true');
+          document.body.style.overflow = '';
+          if (lastFocused) lastFocused.focus();
+        }
+
+        gallery.querySelectorAll('img').forEach(function (img, index) {
+          img.style.cursor = 'pointer';
+          img.addEventListener('click', function () { open(index); });
+        });
+
+        document.querySelectorAll('[data-lightbox-open="' + groupId + '"]').forEach(function (trigger) {
+          trigger.addEventListener('click', function (e) {
+            e.preventDefault();
+            open(0);
+          });
+        });
+
+        closeBtn.addEventListener('click', close);
+        prevBtn.addEventListener('click', function () { show(currentIndex - 1); });
+        nextBtn.addEventListener('click', function () { show(currentIndex + 1); });
+
+        document.addEventListener('keydown', function (e) {
+          if (!lightbox.classList.contains('is-open')) return;
+          if (e.key === 'Escape')     close();
+          if (e.key === 'ArrowLeft')  show(currentIndex - 1);
+          if (e.key === 'ArrowRight') show(currentIndex + 1);
+        });
+      });
+    }());
+  </script>
+
+</body>
+</html>

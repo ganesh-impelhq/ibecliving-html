@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Application — iBEC Living</title>
+  <meta name="description" content="Apply for an apartment with IBEC Building Corporation. Review our leasing guide covering income qualifications, documentation, and the application process.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages/application.css">
+</head>
+<body>
+
+  <header class="site-header" role="banner">
+    <div class="site-header__inner">
+      <a href="index.html" class="site-header__logo" aria-label="iBEC Living — home">
+        <img src="assets/images/logo.png" alt="iBEC Living logo" class="site-logo-img">
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <button
+          class="site-nav__toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-nav-list"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="site-nav__list" id="primary-nav-list" role="list">
+          <li><a href="listings.html"      class="site-nav__link">Apartments</a></li>
+          <li><a href="our-buildings.html" class="site-nav__link">Our Buildings</a></li>
+          <li><a href="application.html"   class="site-nav__link" aria-current="page">Application</a></li>
+          <li><a href="contact.html"       class="site-nav__link">Contact</a></li>
+          <li><a href="#"                  class="site-nav__link site-nav__link--cta">Make a Payment</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ============================================================
+         APPLICATION SECTION
+         ============================================================ -->
+    <section class="app-section" aria-labelledby="application-heading">
+      <h1 class="section-heading section-heading--red" id="application-heading">Application</h1>
+      <div class="divider" aria-hidden="true"></div>
+
+      <p class="app-section__intro">
+        Apply here to see if you are eligible for an apartment. A fee of $20 will be charged per
+        application. Note that each applicant will need to submit a separate application.
+      </p>
+
+      <div class="app-section__cta">
+        <a href="#" class="btn btn--apply">APPLY</a>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         LEASING GUIDE SECTION
+         ============================================================ -->
+    <section class="app-section app-section--leasing" aria-labelledby="leasing-heading">
+      <h2 class="section-heading section-heading--red" id="leasing-heading">Leasing Guide</h2>
+      <div class="divider" aria-hidden="true"></div>
+
+      <p class="app-section__intro app-section__intro--wide">
+        Finding your next home at IBEC is easy and exciting. Take a moment to
+        get familiar with our application procedures to begin the process.
+      </p>
+
+      <div class="accordion" role="list">
+
+        <details class="accordion__item" role="listitem">
+          <summary class="accordion__trigger">
+            <span class="accordion__title">Schedule a Viewing</span>
+            <span class="accordion__icon-wrap" aria-hidden="true">
+              <svg class="accordion__chevron" viewBox="-2.5 -2.5 22 13.5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 0L8.46 8.52L16.97 0" stroke="currentColor" stroke-width="4.66" stroke-miterlimit="10"/>
+              </svg>
+            </span>
+          </summary>
+          <div class="accordion__body">
+            <p>How do I schedule a viewing?</p>
+            <p>Send an email to <a href="mailto:renewals@ibecliving.com">renewals@ibecliving.com</a> to schedule a viewing directly with our marketing team.</p>
+          </div>
+        </details>
+
+        <details class="accordion__item" role="listitem">
+          <summary class="accordion__trigger">
+            <span class="accordion__title">Income Qualifications</span>
+            <span class="accordion__icon-wrap" aria-hidden="true">
+              <svg class="accordion__chevron" viewBox="-2.5 -2.5 22 13.5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 0L8.46 8.52L16.97 0" stroke="currentColor" stroke-width="4.66" stroke-miterlimit="10"/>
+              </svg>
+            </span>
+          </summary>
+          <div class="accordion__body">
+            <p>To qualify for one of our apartments, we ask for a total household income of 40 times the rent. There may be additional restrictions for Low or Middle Income apartments. Our marketing team can walk you through these restrictions during the application process.</p>
+          </div>
+        </details>
+
+        <details class="accordion__item" role="listitem">
+          <summary class="accordion__trigger">
+            <span class="accordion__title">Application Process</span>
+            <span class="accordion__icon-wrap" aria-hidden="true">
+              <svg class="accordion__chevron" viewBox="-2.5 -2.5 22 13.5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 0L8.46 8.52L16.97 0" stroke="currentColor" stroke-width="4.66" stroke-miterlimit="10"/>
+              </svg>
+            </span>
+          </summary>
+          <div class="accordion__body">
+            <p>We rely on our partner, The Closing Docs, to support the application process by providing independent verification of applicant's income.</p>
+          </div>
+        </details>
+
+        <details class="accordion__item" role="listitem">
+          <summary class="accordion__trigger">
+            <span class="accordion__title">Proper Documentation</span>
+            <span class="accordion__icon-wrap" aria-hidden="true">
+              <svg class="accordion__chevron" viewBox="-2.5 -2.5 22 13.5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 0L8.46 8.52L16.97 0" stroke="currentColor" stroke-width="4.66" stroke-miterlimit="10"/>
+              </svg>
+            </span>
+          </summary>
+          <div class="accordion__body">
+            <p>To supplement your application, we ask for the following additional documents:</p>
+            <ul class="accordion__list">
+              <li>An employment verification letter stating your annual salary</li>
+              <li>Last three consecutive paystubs</li>
+              <li>Most recent 1040 and W-2 tax forms</li>
+              <li>Current statement of any significant accounts to show assets</li>
+              <li>A copy of photo ID</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="accordion__item" role="listitem">
+          <summary class="accordion__trigger">
+            <span class="accordion__title">Security Deposits</span>
+            <span class="accordion__icon-wrap" aria-hidden="true">
+              <svg class="accordion__chevron" viewBox="-2.5 -2.5 22 13.5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 0L8.46 8.52L16.97 0" stroke="currentColor" stroke-width="4.66" stroke-miterlimit="10"/>
+              </svg>
+            </span>
+          </summary>
+          <div class="accordion__body">
+            <p>We require a one month security deposit to secure the unit. Once received we take the unit off the market and prepare your lease.</p>
+          </div>
+        </details>
+
+        <details class="accordion__item" role="listitem">
+          <summary class="accordion__trigger">
+            <span class="accordion__title">Lease Signing</span>
+            <span class="accordion__icon-wrap" aria-hidden="true">
+              <svg class="accordion__chevron" viewBox="-2.5 -2.5 22 13.5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 0L8.46 8.52L16.97 0" stroke="currentColor" stroke-width="4.66" stroke-miterlimit="10"/>
+              </svg>
+            </span>
+          </summary>
+          <div class="accordion__body">
+            <p>Leases are sent via Docu-Sign for applicants to sign from home. After the lease has been signed, we ask for the first month's rent before move in.</p>
+          </div>
+        </details>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="site-footer__body">
+
+      <div class="site-footer__col">
+        <a href="index.html" class="site-footer__logo-wrap" aria-label="iBEC Living home">
+          <img src="assets/images/logo.png" alt="iBEC Living logo" class="site-logo-img">
+        </a>
+        <p class="site-footer__blurb">
+          IBEC Building Corporation is a development and management company that has market rate
+          housing within the New York City area. Since its inception in 1982, IBEC has maintained
+          &lsquo;a hands on approach&rsquo; to the management of its buildings.
+        </p>
+      </div>
+
+      <div class="site-footer__col">
+        <h3 class="site-footer__col-heading">Contact</h3>
+        <div class="site-footer__contact-entry">
+          <p class="site-footer__contact-city">MANHATTAN</p>
+          <p class="site-footer__contact-details">
+            90 Broad Street, Suite 2003<br>
+            New York, NY 10004<br>
+            212-747-0214
+          </p>
+        </div>
+        <div class="site-footer__contact-entry">
+          <p class="site-footer__contact-city">BROOKLYN</p>
+          <p class="site-footer__contact-details">
+            455 1st Street, 2nd Floor<br>
+            Brooklyn, NY 11215<br>
+            718-369-2145
+          </p>
+        </div>
+        <div class="site-footer__contact-entry">
+          <a href="mailto:renewals@ibecliving.com" class="site-footer__contact-details">renewals@ibecliving.com</a>
+        </div>
+      </div>
+
+      <div class="site-footer__col">
+        <h3 class="site-footer__col-heading">Helpful Links</h3>
+        <ul class="site-footer__links" role="list">
+          <li><a href="listings.html"    class="site-footer__link">All Apartments Available</a></li>
+          <li><a href="application.html" class="site-footer__link">Application</a></li>
+          <li><a href="#"               class="site-footer__link">Facebook</a></li>
+          <li><a href="#"               class="site-footer__link">X</a></li>
+        </ul>
+      </div>
+
+      <div class="site-footer__col">
+        <h3 class="site-footer__col-heading">Information</h3>
+        <ul class="site-footer__links" role="list">
+          <li><a href="our-buildings.html"  class="site-footer__link">Our Buildings</a></li>
+          <li><a href="index.html"          class="site-footer__link">Home / About Us</a></li>
+          <li><a href="terms.html"          class="site-footer__link">Terms of Use</a></li>
+          <li><a href="privacy-policy.html" class="site-footer__link">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+    </div>
+    <div class="site-footer__bar">
+      <p class="site-footer__copyright">
+        &copy; 2026 IBEC Building Corporation, All Rights Reserved
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var toggle = document.querySelector('.site-nav__toggle');
+      var list   = document.querySelector('.site-nav__list');
+      if (!toggle || !list) return;
+      toggle.addEventListener('click', function () {
+        var expanded = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!expanded));
+        list.classList.toggle('is-open', !expanded);
+        document.body.style.overflow = expanded ? '' : 'hidden';
+      });
+      list.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          toggle.setAttribute('aria-expanded', 'false');
+          list.classList.remove('is-open');
+          document.body.style.overflow = '';
+        });
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && list.classList.contains('is-open')) {
+          toggle.setAttribute('aria-expanded', 'false');
+          list.classList.remove('is-open');
+          document.body.style.overflow = '';
+          toggle.focus();
+        }
+      });
+    }());
+  </script>
+
+</body>
+</html>

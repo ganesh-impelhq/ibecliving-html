@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apartments — iBEC Living</title>
+  <meta name="description" content="Browse no-fee affordable and market-rate apartments available throughout New York City from iBEC Building Corporation.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages/listings.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       HEADER
+       ============================================================ -->
+  <header class="site-header" role="banner">
+    <div class="site-header__inner">
+
+      <a href="index.html" class="site-header__logo" aria-label="iBEC Living — home">
+        <img src="assets/images/logo.png" alt="iBEC Living logo" class="site-logo-img">
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <button
+          class="site-nav__toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-nav-list"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="site-nav__list" id="primary-nav-list" role="list">
+          <li><a href="listings.html"      class="site-nav__link" aria-current="page">Apartments</a></li>
+          <li><a href="our-buildings.html" class="site-nav__link">Our Buildings</a></li>
+          <li><a href="application.html"   class="site-nav__link">Application</a></li>
+          <li><a href="contact.html"       class="site-nav__link">Contact</a></li>
+          <li><a href="#"                  class="site-nav__link site-nav__link--cta">Make a Payment</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- ============================================================
+       MAIN CONTENT
+       ============================================================ -->
+  <main id="main-content">
+
+    <!-- ============================================================
+         PAGE HEADING
+         ============================================================ -->
+    <section class="listings-header" aria-labelledby="listings-heading">
+      <h1 class="section-heading section-heading--red" id="listings-heading">Apartment Listing</h1>
+      <div class="divider" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============================================================
+         LISTINGS GRID
+         4-col × 2-row at desktop.
+         ============================================================ -->
+    <section class="listings-grid" aria-label="Available apartments">
+      <div class="listings-grid__inner">
+
+        <!-- Card 1 — 670 Fulton Street, Apt 3R -->
+        <a href="apartment-detail.html" class="listing-card">
+          <div class="listing-card__image">
+            <img src="assets/images/listing-1.png" alt="670 Fulton Street apartment interior">
+            <div class="listing-card__badge">$2550 p/m</div>
+          </div>
+          <div class="listing-card__body">
+            <p class="listing-card__address">670 Fulton Street, Apt 3R</p>
+            <p class="listing-card__neighborhood">Fort Greene</p>
+            <p class="listing-card__desc">Bright and spacious apartment in the heart of Fort Greene, steps from Greenlight Bookstore and local dining.</p>
+            <div class="listing-card__stats">
+              <span class="listing-card__stat">
+                <img src="assets/images/icons/icon-area.svg" alt="" width="17" height="17" aria-hidden="true">
+                750 Sq Ft
+              </span>
+              <span class="listing-card__stat">
+                <img src="assets/images/icons/icon-bed.svg" alt="" width="17" height="11" aria-hidden="true">
+                1
+              </span>
+              <span class="listing-card__stat">
+                <img src="assets/images/icons/icon-bath.svg" alt="" width="19" height="14" aria-hidden="true">
+                1
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 2 — State Renaissance 326 -->
+        <a href="apartment-detail.html" class="listing-card">
+          <div class="listing-card__image">
+            <img src="assets/images/listing-2.png" alt="State Renaissance apartment interior">
+            <div class="listing-card__badge">$5500 p/m</div>
+          </div>
+          <div class="listing-card__body">
+            <p class="listing-card__address">State Renaissance 326</p>
+            <p class="listing-card__neighborhood">Boerum Hill</p>
+            <p class="listing-card__desc">Expansive three-bedroom home above Brooklyn Fare market with sweeping city views and LEED-certified systems.</p>
+            <div class="listing-card__stats">
+              <span class="listing-card__stat">
+                <img src="assets/images/icons/icon-area.svg" alt="" width="17" height="17" aria-hidden="true">
+                1450 Sq Ft
+              </span>
+              <span class="listing-card__stat">
+                <img src="assets/images/icons/icon-bed.svg" alt="" width="17" height="11" aria-hidden="true">
+                3
+              </span>
+              <span class="listing-card__stat">
+                <img src="assets/images/icons/icon-bath.svg" alt="" width="19" height="14" aria-hidden="true">
+                2
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 3 — 171 Clermont Avenue, Apt 4V -->
+        <a href="apartment-detail.html" class="listing-card">
+          <div class="listing-card__image">
+            <img src="assets/images/listing-3.png" alt="171 Clermont Avenue apartment interior">
+            <div class="listing-card__badge">$1650 p/m</div>
+          </div>
+          <div class="listing-card__body">
+            <p class="listing-card__address">171 Clermont Avenue, Apt 4V</p>
+            <p class="listing-card__neighborhood">Fort Greene</p>
+            <p class="listing-card__desc">Sun-drenched studio in the award-winning Clermont Armory Towers with on-site parking and a school nearby.</p>
+            <div class="listing-card__stats">
+              <span class="listing-card__stat">
+                <img src="assets/images/icons/icon-area.svg" alt="" width="17" height="17" aria-hidden="true">
+                550 Sq Ft
+              </span>
+              <span class="listing-card__stat">
+                <img src="assets/images/icons/icon-bed.svg" alt="" width="17" height="11" aria-hidden="true">
+                0
+              </span>
+              <span class="listing-card__stat">
+                <img src="assets/images/icons/icon-bath.svg" alt="" width="19" height="14" aria-hidden="true">
+                1
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 4 — 1460 Bedford Avenue, Apt 3B -->
+        <a href="apartment-detail.html" class="listing-card">
+          <div class="listing-card__image">
+            <img src="assets/images/listing-4.png" alt="1460 Bedford Avenue apartment interior">
+            <div class="listing-card__badge">$1350 p/m</div>
+          </div>
+          <div class="listing-card__body">
+            <p class="listing-card__address">1460 Bedford Avenue, Apt 3B</p>
+            <p class="listing-card__neighborhood">Crown Heights</p>
+            <p class="listing-card__desc">Affordable studio with high ceilings and hardwood floors in vibrant Crown Heights, close to the A/C trains.</p>
+            <div class="listing-card__stats">
+              <span class="listing-card__stat">
+                <img src="assets/images/icons/icon-area.svg" alt="" width="17" height="17" aria-hidden="true">
+                480 Sq Ft
+              </span>
+              <span class="listing-card__stat">
+                <img src="assets/images/icons/icon-bed.svg" alt="" width="17" height="11" aria-hidden="true">
+                0
+              </span>
+              <span class="listing-card__stat">
+                <img src="assets/images/icons/icon-bath.svg" alt="" width="19" height="14" aria-hidden="true">
+                1
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 5 — 670 Fulton Street, Apt 3R (row 2) -->
+        <a href="apartment-detail.html" class="listing-card">
+          <div class="listing-card__image">
+            <img src="assets/images/listing-1.png" alt="670 Fulton Street apartment interior">
+            <div class="listing-card__badge">$2550 p/m</div>
+          </div>
+          <div class="listing-card__body">
+            <p class="listing-card__address">670 Fulton Street, Apt 3R</p>
+            <p class="listing-card__neighborhood">Fort Greene</p>
+            <p class="listing-card__desc">Bright and spacious apartment in the heart of Fort Greene, steps from Greenlight Bookstore and local dining.</p>
+            <div class="listing-card__stats">
+              <span class="listing-card__stat">
+                <img src="assets/images/icons/icon-area.svg" alt="" width="17" height="17" aria-hidden="true">
+                750 Sq Ft
+              </span>
+              <span class="listing-card__stat">
+                <img src="assets/images/icons/icon-bed.svg" alt="" width="17" height="11" aria-hidden="true">
+                1
+              </span>
+              <span class="listing-card__stat">
+                <img src="assets/images/icons/icon-bath.svg" alt="" width="19" height="14" aria-hidden="true">
+                1
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 6 — State Renaissance 326 (row 2) -->
+        <a href="apartment-detail.html" class="listing-card">
+          <div class="listing-card__image">
+            <img src="assets/images/listing-2.png" alt="State Renaissance apartment interior">
+            <div class="listing-card__badge">$5500 p/m</div>
+          </div>
+          <div class="listing-card__body">
+            <p class="listing-card__address">State Renaissance 326</p>
+            <p class="listing-card__neighborhood">Boerum Hill</p>
+            <p class="listing-card__desc">Expansive three-bedroom home above Brooklyn Fare market with sweeping city views and LEED-certified systems.</p>
+            <div class="listing-card__stats">
+              <span class="listing-card__stat">
+                <img src="assets/images/icons/icon-area.svg" alt="" width="17" height="17" aria-hidden="true">
+                1450 Sq Ft
+              </span>
+              <span class="listing-card__stat">
+                <img src="assets/images/icons/icon-bed.svg" alt="" width="17" height="11" aria-hidden="true">
+                3
+              </span>
+              <span class="listing-card__stat">
+                <img src="assets/images/icons/icon-bath.svg" alt="" width="19" height="14" aria-hidden="true">
+                2
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 7 — 171 Clermont Avenue, Apt 4V (row 2) -->
+        <a href="apartment-detail.html" class="listing-card">
+          <div class="listing-card__image">
+            <img src="assets/images/listing-3.png" alt="171 Clermont Avenue apartment interior">
+            <div class="listing-card__badge">$1650 p/m</div>
+          </div>
+          <div class="listing-card__body">
+            <p class="listing-card__address">171 Clermont Avenue, Apt 4V</p>
+            <p class="listing-card__neighborhood">Fort Greene</p>
+            <p class="listing-card__desc">Sun-drenched studio in the award-winning Clermont Armory Towers with on-site parking and a school nearby.</p>
+            <div class="listing-card__stats">
+              <span class="listing-card__stat">
+                <img src="assets/images/icons/icon-area.svg" alt="" width="17" height="17" aria-hidden="true">
+                550 Sq Ft
+              </span>
+              <span class="listing-card__stat">
+                <img src="assets/images/icons/icon-bed.svg" alt="" width="17" height="11" aria-hidden="true">
+                0
+              </span>
+              <span class="listing-card__stat">
+                <img src="assets/images/icons/icon-bath.svg" alt="" width="19" height="14" aria-hidden="true">
+                1
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 8 — 1460 Bedford Avenue, Apt 3B (row 2) -->
+        <a href="apartment-detail.html" class="listing-card">
+          <div class="listing-card__image">
+            <img src="assets/images/listing-4.png" alt="1460 Bedford Avenue apartment interior">
+            <div class="listing-card__badge">$1350 p/m</div>
+          </div>
+          <div class="listing-card__body">
+            <p class="listing-card__address">1460 Bedford Avenue, Apt 3B</p>
+            <p class="listing-card__neighborhood">Crown Heights</p>
+            <p class="listing-card__desc">Affordable studio with high ceilings and hardwood floors in vibrant Crown Heights, close to the A/C trains.</p>
+            <div class="listing-card__stats">
+              <span class="listing-card__stat">
+                <img src="assets/images/icons/icon-area.svg" alt="" width="17" height="17" aria-hidden="true">
+                480 Sq Ft
+              </span>
+              <span class="listing-card__stat">
+                <img src="assets/images/icons/icon-bed.svg" alt="" width="17" height="11" aria-hidden="true">
+                0
+              </span>
+              <span class="listing-card__stat">
+                <img src="assets/images/icons/icon-bath.svg" alt="" width="19" height="14" aria-hidden="true">
+                1
+              </span>
+            </div>
+          </div>
+        </a>
+
+      </div><!-- /.listings-grid__inner -->
+    </section><!-- /.listings-grid -->
+
+  </main><!-- /#main-content -->
+
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="site-footer" role="contentinfo">
+
+    <div class="site-footer__body">
+
+      <!-- Column 1: Logo + Company blurb -->
+      <div class="site-footer__col">
+        <a href="index.html" class="site-footer__logo-wrap" aria-label="iBEC Living home">
+          <img src="assets/images/logo.png" alt="iBEC Living logo" class="site-logo-img">
+        </a>
+        <p class="site-footer__blurb">
+          IBEC Building Corporation is a development and management company that has market rate
+          housing within the New York City area. Since its inception in 1982, IBEC has maintained
+          &lsquo;a hands on approach&rsquo; to the management of its buildings.
+        </p>
+      </div>
+
+      <!-- Column 2: Contact -->
+      <div class="site-footer__col">
+        <h3 class="site-footer__col-heading">Contact</h3>
+
+        <div class="site-footer__contact-entry">
+          <p class="site-footer__contact-city">MANHATTAN</p>
+          <p class="site-footer__contact-details">
+            90 Broad Street, Suite 2003<br>
+            New York, NY 10004<br>
+            212-747-0214
+          </p>
+        </div>
+
+        <div class="site-footer__contact-entry">
+          <p class="site-footer__contact-city">BROOKLYN</p>
+          <p class="site-footer__contact-details">
+            455 1st Street, 2nd Floor<br>
+            Brooklyn, NY 11215<br>
+            718-369-2145
+          </p>
+        </div>
+
+        <div class="site-footer__contact-entry">
+          <a href="mailto:renewals@ibecliving.com" class="site-footer__contact-details">renewals@ibecliving.com</a>
+        </div>
+      </div>
+
+      <!-- Column 3: Helpful Links -->
+      <div class="site-footer__col">
+        <h3 class="site-footer__col-heading">Helpful Links</h3>
+        <ul class="site-footer__links" role="list">
+          <li><a href="listings.html"    class="site-footer__link">All Apartments Available</a></li>
+          <li><a href="application.html" class="site-footer__link">Application</a></li>
+          <li><a href="#"               class="site-footer__link">Facebook</a></li>
+          <li><a href="#"               class="site-footer__link">X</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Information -->
+      <div class="site-footer__col">
+        <h3 class="site-footer__col-heading">Information</h3>
+        <ul class="site-footer__links" role="list">
+          <li><a href="our-buildings.html"  class="site-footer__link">Our Buildings</a></li>
+          <li><a href="index.html"          class="site-footer__link">Home / About Us</a></li>
+          <li><a href="terms.html"          class="site-footer__link">Terms of Use</a></li>
+          <li><a href="privacy-policy.html" class="site-footer__link">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+    </div><!-- /.site-footer__body -->
+
+    <div class="site-footer__bar">
+      <p class="site-footer__copyright">
+        &copy; 2026 IBEC Building Corporation, All Rights Reserved
+      </p>
+    </div>
+
+  </footer><!-- /.site-footer -->
+
+
+  <!-- ============================================================
+       MOBILE NAV TOGGLE
+       ============================================================ -->
+  <script>
+    (function () {
+      var toggle = document.querySelector('.site-nav__toggle');
+      var list   = document.querySelector('.site-nav__list');
+      if (!toggle || !list) return;
+
+      toggle.addEventListener('click', function () {
+        var expanded = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!expanded));
+        list.classList.toggle('is-open', !expanded);
+        document.body.style.overflow = expanded ? '' : 'hidden';
+      });
+
+      list.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          toggle.setAttribute('aria-expanded', 'false');
+          list.classList.remove('is-open');
+          document.body.style.overflow = '';
+        });
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && list.classList.contains('is-open')) {
+          toggle.setAttribute('aria-expanded', 'false');
+          list.classList.remove('is-open');
+          document.body.style.overflow = '';
+          toggle.focus();
+        }
+      });
+    }());
+  </script>
+
+</body>
+</html>
