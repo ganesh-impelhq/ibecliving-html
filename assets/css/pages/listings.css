@@ -1,0 +1,152 @@
+/* ============================================================
+   PAGE — listings.html
+   Figma: node 16:4546, 1920 px wide
+   ============================================================ */
+
+/* ============================================================
+   PAGE HEADING
+   ============================================================ */
+.listings-header {
+  padding: var(--space-xl) var(--space-lg) 58px;
+  text-align: center;
+}
+
+.listings-header .section-heading {
+  margin-bottom: var(--space-md);
+}
+
+/* ============================================================
+   LISTINGS GRID
+   4-col × N-row fluid grid of listing cards.
+   ============================================================ */
+.listings-grid {
+  padding: 0 var(--space-lg) var(--space-2xl);
+}
+
+.listings-grid__inner {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  column-gap: var(--space-md);
+  row-gap: 50px;
+}
+
+/* ============================================================
+   LISTING CARD — listings-page overrides
+   Base card shell comes from components.css.
+   Override text colours (components.css defaults to white for
+   hero-overlay cards; here text sits on a white background).
+   ============================================================ */
+
+/* Price badge overlaid on the card image */
+.listing-card__badge {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: var(--color-red);
+  color: var(--color-white);
+  font-size: var(--text-card);
+  font-weight: 900;
+  line-height: 1.2;
+  padding: 10px 16px;
+}
+
+/* Dark text below the image */
+.listing-card__address {
+  color: var(--color-text-dark);
+}
+
+.listing-card__neighborhood {
+  color: var(--color-text-dark);
+  font-weight: 700; /* Bold italic — components.css already sets italic */
+}
+
+/* Short description — clamp to 3 lines */
+.listing-card__desc {
+  font-size: var(--text-footer);
+  font-weight: 400;
+  color: var(--color-text-dark);
+  line-height: 1.6;
+  margin-top: var(--space-md);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Stats row — sqft / beds / baths */
+.listing-card__stats {
+  display: inline-flex;
+  align-items: stretch;
+  margin-top: var(--space-md);
+  padding: 12px 0;
+  border: 1px solid var(--color-bg-light);
+  border-radius: 3px;
+  background-color: var(--color-white);
+  font-size: var(--text-footer);
+  font-weight: 700;
+  color: var(--color-text-gray);
+}
+
+.listing-card__stat {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  padding: 0 14px;
+}
+
+.listing-card__stat img {
+  flex-shrink: 0;
+  display: block;
+}
+
+.listing-card__stat + .listing-card__stat {
+  border-left: 1px solid var(--color-bg-light);
+}
+
+/* ============================================================
+   RESPONSIVE — Listings
+   ============================================================ */
+
+/* ≤1200px — 2-col grid; aligns with footer 2-col breakpoint */
+@media (max-width: 1200px) {
+  .listings-grid__inner {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ≤1024px — tablet: scale heading gap back toward space-lg */
+@media (max-width: 1024px) {
+  .listings-header {
+    padding-bottom: var(--space-lg);
+  }
+}
+
+/* ≤768px — match header space-md inset */
+@media (max-width: 768px) {
+  .listings-header {
+    padding: 48px var(--space-md) var(--space-md);
+  }
+
+  .listings-grid {
+    padding: 0 var(--space-md) var(--space-xl);
+  }
+}
+
+/* ≤576px — single column */
+@media (max-width: 576px) {
+  .listings-grid__inner {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ≤375px — match header space-sm inset */
+@media (max-width: 375px) {
+  .listings-header {
+    padding: 40px var(--space-sm) var(--space-sm);
+  }
+
+  .listings-grid {
+    padding: 0 var(--space-sm) var(--space-xl);
+  }
+}

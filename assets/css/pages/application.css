@@ -1,0 +1,272 @@
+/* ============================================================
+   PAGE — application.html
+   Figma: node 98:1374 (collapsed) + 100:1813 (expanded states)
+   ============================================================ */
+
+/* ============================================================
+   PAGE SECTIONS — APPLICATION + LEASING GUIDE
+   ============================================================ */
+.app-section {
+  padding: var(--space-xl) var(--space-lg) 0;
+  text-align: center;
+}
+
+.app-section--leasing {
+  padding-bottom: var(--space-2xl);
+}
+
+.app-section .section-heading {
+  margin-bottom: var(--space-md);
+}
+
+.app-section__intro {
+  font-size: var(--text-sub);
+  font-weight: 400;
+  color: var(--color-text-dark);
+  line-height: 1.5;
+  max-width: 1249px;
+  margin-inline: auto;
+  margin-top: var(--space-lg);
+}
+
+.app-section__intro--wide {
+  max-width: 1479px;
+}
+
+/* APPLY button — red bg, rounded, centered */
+.app-section__cta {
+  margin-top: var(--space-xl);
+  padding-bottom: var(--space-2xl);
+}
+
+.btn--apply {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-red);
+  color: var(--color-white);
+  font-family: var(--font-primary);
+  font-size: var(--text-nav);
+  font-weight: 700;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 19px 41px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn--apply:hover {
+  background-color: var(--color-red-cta);
+  text-decoration: none;
+}
+
+/* ============================================================
+   ACCORDION
+   Uses <details>/<summary> — no JS required.
+   Collapsed: dark bold title + down chevron.
+   Open: red title + grey body text + up chevron.
+   ============================================================ */
+.accordion {
+  max-width: var(--container-inner);
+  margin-inline: auto;
+  margin-top: var(--space-lg);
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+/* Remove default marker */
+.accordion__item {
+  position: relative;
+  list-style: none;
+  background-color: #f9fbfd;
+  border: 1px solid var(--color-bg-light);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+/* When open, the divider runs the full height of the card (trigger
+   + body), not just the trigger row — positioned to align exactly
+   with .accordion__icon-wrap's border-left (65px = trigger's right
+   padding 22px + chevron margin-left 22px + chevron width 20px +
+   border width 1px). top/bottom inset (18px) matches the trigger's
+   own padding, so the line keeps the same vertical breathing room
+   it had in the closed state instead of running full-bleed. */
+.accordion__item[open]::before {
+  content: '';
+  position: absolute;
+  top: 18px;
+  bottom: 18px;
+  right: 65px;
+  width: 1px;
+  background-color: var(--color-bg-light);
+  pointer-events: none;
+}
+
+.accordion__item summary {
+  list-style: none;
+}
+
+.accordion__item summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Trigger row — min-height kept explicit (was previously inherited
+   from .accordion__icon-wrap's own min-height/stretch) so the row
+   doesn't shrink once the icon is taken out of flow on open */
+.accordion__trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 74px;
+  padding: 18px 22px;
+  cursor: pointer;
+  user-select: none;
+  gap: var(--space-md);
+}
+
+.accordion__trigger:hover {
+  background-color: #f0f4f8;
+}
+
+/* Title — dark when collapsed */
+.accordion__title {
+  font-size: var(--text-nav);
+  font-weight: 700;
+  color: var(--color-text-dark);
+  line-height: 1.3;
+  transition: color 0.2s ease;
+}
+
+/* Icon wrap — vertical divider line + chevron (Figma "Group 11").
+   No padding-left here: the title-to-border gap already comes from
+   .accordion__trigger's own `gap`, and the border-to-chevron gap
+   comes solely from .accordion__chevron's margin-left below — so
+   it stays in lockstep with the chevron-to-right-edge gap. */
+.accordion__icon-wrap {
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  min-height: 38px;
+  border-left: 1px solid var(--color-bg-light);
+}
+
+/* Chevron — Figma-exact down arrow (path geometry + stroke-width
+   ratio taken from the real "Group 11" asset), flips up when open.
+   margin-left matches .accordion__trigger's own right padding (22px)
+   so the chevron sits centered between the border line and the
+   trigger's right edge. */
+.accordion__chevron {
+  flex-shrink: 0;
+  width: 20px;
+  height: 10px;
+  margin-left: 22px;
+  color: var(--color-text-gray);
+  transition: transform 0.25s ease, color 0.2s ease;
+}
+
+/* Open state — title red, chevron flips up and turns red.
+   The icon-wrap's own border is dropped here since the full-height
+   ::before divider (above) takes over for the whole open card. */
+.accordion__item[open] .accordion__title {
+  color: var(--color-red);
+}
+
+/* Lift the icon out of the trigger row and center it on the whole
+   open card (trigger + body), matching the full-height divider line */
+.accordion__item[open] .accordion__icon-wrap {
+  position: absolute;
+  top: 50%;
+  right: 22px;
+  transform: translateY(-50%);
+  border-left: none;
+}
+
+.accordion__item[open] .accordion__chevron {
+  transform: rotate(180deg);
+  color: var(--color-red);
+}
+
+/* Body — hidden until open */
+.accordion__body {
+  padding: 0 22px 22px;
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--color-text-gray);
+  line-height: 1.6;
+}
+
+.accordion__body p + p {
+  margin-top: 12px;
+}
+
+.accordion__body a {
+  color: var(--color-text-dark);
+  text-decoration: underline;
+}
+
+.accordion__body a:hover {
+  color: var(--color-red);
+}
+
+/* Documentation bullet list */
+.accordion__list {
+  margin-top: 12px;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.accordion__list li::before {
+  content: '– ';
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+
+@media (max-width: 1024px) {
+  .app-section {
+    padding-top: var(--space-lg);
+  }
+}
+
+@media (max-width: 768px) {
+  .app-section {
+    padding: var(--space-lg) var(--space-md) 0;
+  }
+
+  .app-section--leasing {
+    padding-bottom: var(--space-xl);
+  }
+
+  .app-section__intro {
+    font-size: var(--text-sub);
+  }
+
+  .accordion {
+    gap: var(--space-md);
+  }
+
+  .accordion__body {
+    font-size: var(--text-footer);
+  }
+}
+
+@media (max-width: 375px) {
+  .app-section {
+    padding-top: var(--space-md);
+    padding-inline: var(--space-sm);
+  }
+
+
+  .app-section__cta {
+    margin-top: var(--space-lg);
+    padding-bottom: var(--space-xl);
+  }
+}

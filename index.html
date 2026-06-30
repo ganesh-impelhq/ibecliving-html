@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iBEC Living — No Fee Affordable &amp; Market Rate Housing in NYC</title>
+  <meta name="description" content="iBEC Building Corporation develops and manages over 1,000 no-fee affordable and market rate apartments throughout New York City. Founded 1982 in Fort Greene, Brooklyn.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages/index.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       HEADER
+       ============================================================ -->
+  <header class="site-header" role="banner">
+    <div class="site-header__inner">
+
+      <a href="index.html" class="site-header__logo" aria-label="iBEC Living — home">
+        <img src="assets/images/logo.png" alt="iBEC Living logo" class="site-logo-img">
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <button
+          class="site-nav__toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-nav-list"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="site-nav__list" id="primary-nav-list" role="list">
+          <li><a href="listings.html"      class="site-nav__link">Apartments</a></li>
+          <li><a href="our-buildings.html" class="site-nav__link">Our Buildings</a></li>
+          <li><a href="application.html"   class="site-nav__link">Application</a></li>
+          <li><a href="contact.html"       class="site-nav__link">Contact</a></li>
+          <li><a href="#"                  class="site-nav__link site-nav__link--cta">Make a Payment</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- ============================================================
+       MAIN CONTENT
+       ============================================================ -->
+  <main id="main-content">
+
+    <!-- ============================================================
+         HERO SECTION
+         1920 × 1280 px full-bleed background image.
+         Listing carousel sits at y=509px inside the hero.
+         ============================================================ -->
+    <section class="hero" aria-label="Featured listings">
+      <img class="hero__bg" src="assets/images/hero-bg.jpg" alt="New York City apartment building exterior">
+
+      <div class="hero__carousel" role="region" aria-label="Featured apartment listings">
+
+        <button class="hero__arrow hero__arrow--prev" aria-label="Previous listings">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M23 12H1M7 7L1 12L7 17" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+
+        <div class="hero__cards">
+
+          <article class="hero-card">
+            <div class="hero-card__image">
+              <img src="assets/images/card-1.png" alt="670 Fulton Street apartment photo">
+            </div>
+            <div class="hero-card__body">
+              <p class="hero-card__address" title="670 Fulton Street, Apt 3R">670 Fulton Street, Apt 3R</p>
+              <p class="hero-card__neighborhood" title="Fort Greene">Fort Greene</p>
+              <p class="hero-card__price" title="$2550 p/m">$2550 p/m</p>
+            </div>
+          </article>
+
+          <article class="hero-card">
+            <div class="hero-card__image">
+              <img src="assets/images/card-2.png" alt="State Renaissance apartment photo">
+            </div>
+            <div class="hero-card__body">
+              <p class="hero-card__address" title="State Renaissance 326">State Renaissance 326</p>
+              <p class="hero-card__neighborhood" title="Boerum Hill">Boerum Hill</p>
+              <p class="hero-card__price" title="$5500 p/m">$5500 p/m</p>
+            </div>
+          </article>
+
+          <article class="hero-card">
+            <div class="hero-card__image">
+              <img src="assets/images/card-3.png" alt="171 Clermont Avenue apartment photo">
+            </div>
+            <div class="hero-card__body">
+              <p class="hero-card__address" title="171 Clermont Avenue, Apt 4V">171 Clermont Avenue, Apt 4V</p>
+              <p class="hero-card__neighborhood" title="Fort Greene">Fort Greene</p>
+              <p class="hero-card__price" title="$1650 p/m">$1650 p/m</p>
+            </div>
+          </article>
+
+          <article class="hero-card">
+            <div class="hero-card__image">
+              <img src="assets/images/card-4.png" alt="670 Fulton Street apartment photo">
+            </div>
+            <div class="hero-card__body">
+              <p class="hero-card__address" title="670 Fulton Street, Apt 3R">670 Fulton Street, Apt 3R</p>
+              <p class="hero-card__neighborhood" title="Fort Greene">Fort Greene</p>
+              <p class="hero-card__price" title="$1350 p/m">$1350 p/m</p>
+            </div>
+          </article>
+
+        </div><!-- /.hero__cards -->
+
+        <button class="hero__arrow hero__arrow--next" aria-label="Next listings">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M1 12H23M17 7L23 12L17 17" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+
+      </div><!-- /.hero__carousel -->
+    </section><!-- /.hero -->
+
+
+    <!-- ============================================================
+         ABOUT / TAGLINE SECTION
+         "NO FEE AFFORDABLE AND MARKET RATE HOUSING"
+         Figma y=1348px (68px below hero end), 60px red heading.
+         ============================================================ -->
+    <section class="section-about" aria-labelledby="about-heading">
+
+      <h1 class="section-about__heading" id="about-heading">
+        No Fee Affordable<br>
+        and Market Rate Housing
+      </h1>
+
+      <div class="divider section-about__divider" aria-hidden="true"></div>
+
+      <p class="section-about__text">
+        IBEC Building Corporation was founded in 1982 by brothers Samy and Hesky Brahimy, with
+        its roots in Fort Greene, Brooklyn. Since then, IBEC has developed and currently manages over
+        1000 apartments throughout New York City and has received broad recognition and awards.
+        IBEC takes pride in the reputation it has earned as a &ldquo;developer that cares&rdquo;.
+      </p>
+
+    </section><!-- /.section-about -->
+
+
+    <!-- ============================================================
+         HISTORY / COMPANY STORY SECTION
+         Two-column text layout with image.
+         Container: max-width 1182px, centered.
+         ============================================================ -->
+    <section class="section-history" aria-labelledby="history-heading">
+      <h2 class="sr-only" id="history-heading">Our History</h2>
+
+      <div class="section-history__inner">
+
+        <!-- Left column: text + image below -->
+        <div class="section-history__col">
+          <div class="section-history__text">
+            <p>Of notable achievement is the historic rehabilitation of a turn of the century
+            apartment building in 1986, known as &ldquo;The Portland&rdquo;, located at the corner
+            of South Portland Avenue and Fulton Street in Fort Greene. This 45 unit development
+            spurred the revival of Fulton Street in the heart of Fort Greene and currently is home
+            to the well-known Greenlight Bookstore.</p>
+
+            <p>IBEC additionally embarked, in partnership with John Frezza of Strategic
+            Construction Corp., on the $14m dollar rehabilitation and adaptive reuse of the Historic
+            Clermont Armory in Fort Greene, Brooklyn. Completed in 2000, the Clermont Armory Towers
+            consist of 111 apartments. The development additionally includes a school and an indoor
+            parking garage. The development of the Clermont Armory contributed greatly to the
+            revitalization of Myrtle Avenue. In 2001, the Clermont Armory was selected as the best
+            building in the residential category in the Brooklyn Chamber of Commerce&rsquo;s
+            Building Brooklyn awards.</p>
+
+            <p>In the few years following the development of the Clermont Armory, IBEC embarked on
+            the development of State Renaissance Court. This 158-unit project was an engineering
+            challenge in addition to being one of the first major projects to be undertaken in the
+            heart of Downtown Brooklyn. The building sits directly atop a subway station, and thus
+            had to be seismically isolated</p>
+          </div>
+          <img class="section-history__image section-history__image--bottom" src="assets/images/history-2.jpg" alt="IBEC building interior photograph">
+        </div>
+
+        <!-- Right column: image at top, then text -->
+        <div class="section-history__col">
+          <img class="section-history__image" src="assets/images/history.jpg" alt="IBEC building exterior photograph">
+
+          <div class="section-history__text">
+            <p>from the structure below using spring isolators (the first of its kind in NYC).
+            This mixed income project is currently home to the Brooklyn Fare supermarket and a
+            vibrant retail shopping strip that has played a major role in the transformation of the
+            area. The design and construction of sixteen contemporary styled townhouses on State
+            Street was the culmination of over 40 years of experience of living and working in
+            Brownstone Brooklyn. These meticulously designed one and two family homes epitomize the
+            essence of townhouse living. With a classical fa&ccedil;ade design, accented by
+            carefully crafted sections of pre-cast concrete, these luxurious and well-crafted homes
+            allude to an era of glory and simplicity.</p>
+
+            <p>On the inside however, the design incorporates the necessities of today&rsquo;s
+            modern society, including a private elevator to traverse all six stories of this
+            vertical home, a modern and functional kitchen, and family spaces including a sunny
+            penthouse floor, where families can spend quality time together. To top it off, all
+            these features have all been incorporated into an energy efficient and environmentally
+            sustainable design (LEED Gold) that are sensitive and respectful of our natural
+            environment.</p>
+
+            <p>IBEC has recently embarked on the conversion of the Clermont Armory to a
+            condominium as a means of making home ownership in this prime neighborhood possible for
+            many middle-income New Yorkers. This process, if successful, can become a paradigm for
+            reverting other buildings back to an affordable form of home ownership.</p>
+          </div>
+        </div>
+
+      </div><!-- /.section-history__inner -->
+    </section><!-- /.section-history -->
+
+  </main><!-- /#main-content -->
+
+
+  <!-- ============================================================
+       FOOTER
+       479 px tall. 4 columns: logo+blurb | Contact | Helpful Links | Information.
+       Figma node 106:2042.
+       ============================================================ -->
+  <footer class="site-footer" role="contentinfo">
+
+    <div class="site-footer__body">
+
+      <!-- Column 1: Logo + Company blurb -->
+      <div class="site-footer__col">
+        <a href="index.html" class="site-footer__logo-wrap" aria-label="iBEC Living home">
+          <img src="assets/images/logo.png" alt="iBEC Living logo" class="site-logo-img">
+        </a>
+        <p class="site-footer__blurb">
+          IBEC Building Corporation is a development and management company that has market rate
+          housing within the New York City area. Since its inception in 1982, IBEC has maintained
+          &lsquo;a hands on approach&rsquo; to the management of its buildings.
+        </p>
+      </div>
+
+      <!-- Column 2: Contact -->
+      <div class="site-footer__col">
+        <h3 class="site-footer__col-heading">Contact</h3>
+
+        <div class="site-footer__contact-entry">
+          <p class="site-footer__contact-city">MANHATTAN</p>
+          <p class="site-footer__contact-details">
+            90 Broad Street, Suite 2003<br>
+            New York, NY 10004<br>
+            212-747-0214
+          </p>
+        </div>
+
+        <div class="site-footer__contact-entry">
+          <p class="site-footer__contact-city">BROOKLYN</p>
+          <p class="site-footer__contact-details">
+            455 1st Street, 2nd Floor<br>
+            Brooklyn, NY 11215<br>
+            718-369-2145
+          </p>
+        </div>
+
+        <div class="site-footer__contact-entry">
+          <a href="mailto:renewals@ibecliving.com" class="site-footer__contact-details">renewals@ibecliving.com</a>
+        </div>
+      </div>
+
+      <!-- Column 3: Helpful Links -->
+      <div class="site-footer__col">
+        <h3 class="site-footer__col-heading">Helpful Links</h3>
+        <ul class="site-footer__links" role="list">
+          <li><a href="listings.html"    class="site-footer__link">All Apartments Available</a></li>
+          <li><a href="application.html" class="site-footer__link">Application</a></li>
+          <li><a href="#"               class="site-footer__link">Facebook</a></li>
+          <li><a href="#"               class="site-footer__link">X</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Information -->
+      <div class="site-footer__col">
+        <h3 class="site-footer__col-heading">Information</h3>
+        <ul class="site-footer__links" role="list">
+          <li><a href="our-buildings.html"  class="site-footer__link">Our Buildings</a></li>
+          <li><a href="index.html"          class="site-footer__link">Home / About Us</a></li>
+          <li><a href="terms.html"          class="site-footer__link">Terms of Use</a></li>
+          <li><a href="privacy-policy.html" class="site-footer__link">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+    </div><!-- /.site-footer__body -->
+
+    <div class="site-footer__bar">
+      <p class="site-footer__copyright">
+        &copy; 2026 IBEC Building Corporation, All Rights Reserved
+      </p>
+    </div>
+
+  </footer><!-- /.site-footer -->
+
+
+  <!-- ============================================================
+       MOBILE NAV TOGGLE
+       ============================================================ -->
+  <script>
+    (function () {
+      /* Carousel arrow navigation — scroll one card at a time */
+      var cards    = document.querySelector('.hero__cards');
+      var prevBtn  = document.querySelector('.hero__arrow--prev');
+      var nextBtn  = document.querySelector('.hero__arrow--next');
+      if (cards && prevBtn && nextBtn) {
+        function cardScrollWidth() {
+          var first = cards.firstElementChild;
+          return first ? first.offsetWidth : cards.offsetWidth;
+        }
+        prevBtn.addEventListener('click', function () {
+          cards.scrollBy({ left: -cardScrollWidth(), behavior: 'smooth' });
+        });
+        nextBtn.addEventListener('click', function () {
+          cards.scrollBy({ left: cardScrollWidth(), behavior: 'smooth' });
+        });
+      }
+
+      /* Mobile nav toggle */
+      var toggle = document.querySelector('.site-nav__toggle');
+      var list   = document.querySelector('.site-nav__list');
+      if (!toggle || !list) return;
+
+      toggle.addEventListener('click', function () {
+        var expanded = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!expanded));
+        list.classList.toggle('is-open', !expanded);
+        document.body.style.overflow = expanded ? '' : 'hidden';
+      });
+
+      // Close on link click
+      list.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          toggle.setAttribute('aria-expanded', 'false');
+          list.classList.remove('is-open');
+          document.body.style.overflow = '';
+        });
+      });
+
+      // Close on Escape key
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && list.classList.contains('is-open')) {
+          toggle.setAttribute('aria-expanded', 'false');
+          list.classList.remove('is-open');
+          document.body.style.overflow = '';
+          toggle.focus();
+        }
+      });
+    }());
+  </script>
+
+</body>
+</html>
