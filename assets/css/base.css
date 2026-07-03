@@ -27,6 +27,14 @@
   --text-sub:      36px;
   --text-heading:  60px;
 
+  /* .section-heading optical trim: at line-height 1.1, uppercase glyph
+     ink sits measurably below the line box's top edge (measured via
+     canvas actualBoundingBoxAscent), which makes the gap above a large
+     heading read as bigger than an equal-px gap bounded by a hard-edge
+     divider below it. This pulls the heading up to compensate — kept
+     in lockstep with --text-heading at each breakpoint below. */
+  --heading-optical-trim: -13px;
+
   /* --- Spacing --- */
   --space-xs:   8px;
   --space-sm:  16px;
@@ -186,6 +194,8 @@ button {
     --text-body:    17px;
     --text-card:    20px;
     --text-nav:     18px;
+    --text-footer:  16px; /* keep smaller than --text-body (17px) at this breakpoint */
+    --heading-optical-trim: -8.8px;
   }
 }
 
@@ -193,6 +203,7 @@ button {
   :root {
     --text-heading: 28px;
     --text-sub:     20px;
+    --heading-optical-trim: -6.4px;
     --text-card:    18px; /* narrow 1-card: prevent address wrapping */
   }
 }

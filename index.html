@@ -316,15 +316,48 @@
       var prevBtn  = document.querySelector('.hero__arrow--prev');
       var nextBtn  = document.querySelector('.hero__arrow--next');
       if (cards && prevBtn && nextBtn) {
+        var isScrolling = false;
+        var scrollEndTimer = null;
+
         function cardScrollWidth() {
           var first = cards.firstElementChild;
           return first ? first.offsetWidth : cards.offsetWidth;
         }
+
+        // Snap to an absolute card index rather than a relative delta, so
+        // any drift self-corrects instead of compounding across clicks.
+        function goToCard(step) {
+          if (isScrolling) return;
+          var width = cardScrollWidth();
+          if (!width) return;
+          var currentIndex = Math.round(cards.scrollLeft / width);
+          var maxIndex = cards.children.length - 1;
+          var targetIndex = Math.max(0, Math.min(maxIndex, currentIndex + step));
+          if (targetIndex === currentIndex) return;
+
+          isScrolling = true;
+          cards.scrollTo({ left: targetIndex * width, behavior: 'smooth' });
+
+          // iOS Safari can land between snap points if a new scroll is
+          // triggered before the previous smooth-scroll settles, so we
+          // ignore further clicks until scrolling has fully stopped.
+          clearInterval(scrollEndTimer);
+          var lastLeft = cards.scrollLeft;
+          scrollEndTimer = setInterval(function () {
+            if (cards.scrollLeft === lastLeft) {
+              clearInterval(scrollEndTimer);
+              isScrolling = false;
+            } else {
+              lastLeft = cards.scrollLeft;
+            }
+          }, 100);
+        }
+
         prevBtn.addEventListener('click', function () {
-          cards.scrollBy({ left: -cardScrollWidth(), behavior: 'smooth' });
+          goToCard(-1);
         });
         nextBtn.addEventListener('click', function () {
-          cards.scrollBy({ left: cardScrollWidth(), behavior: 'smooth' });
+          goToCard(1);
         });
       }
 

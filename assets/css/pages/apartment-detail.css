@@ -486,10 +486,6 @@
     gap: var(--space-md);
   }
 
-  .apt-title-bar__heading {
-    font-size: 48px;
-  }
-
   .apt-gallery__grid {
     gap: var(--space-sm);
   }

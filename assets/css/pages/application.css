@@ -26,7 +26,7 @@
   line-height: 1.5;
   max-width: 1249px;
   margin-inline: auto;
-  margin-top: var(--space-lg);
+  margin-top: var(--space-xl);
 }
 
 .app-section__intro--wide {
@@ -191,9 +191,11 @@
   color: var(--color-red);
 }
 
-/* Body — hidden until open */
+/* Body — hidden until open. Right padding cleared to 80px (65px
+   divider offset + breathing room) so text wraps before it reaches
+   the full-height divider line / chevron on the right. */
 .accordion__body {
-  padding: 0 22px 22px;
+  padding: 0 80px 22px 22px;
   font-size: 22px;
   font-weight: 400;
   color: var(--color-text-gray);
@@ -234,6 +236,10 @@
   .app-section {
     padding-top: var(--space-lg);
   }
+
+  .app-section__intro {
+    margin-top: var(--space-lg);
+  }
 }
 
 @media (max-width: 768px) {
@@ -260,10 +266,13 @@
 
 @media (max-width: 375px) {
   .app-section {
-    padding-top: var(--space-md);
+    padding-top: var(--space-lg);
     padding-inline: var(--space-sm);
   }
 
+  .app-section__intro {
+    margin-top: var(--space-lg);
+  }
 
   .app-section__cta {
     margin-top: var(--space-lg);

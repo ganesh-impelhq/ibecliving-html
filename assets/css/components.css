@@ -321,6 +321,7 @@
   font-weight: 300;
   line-height: 1.1;
   text-transform: uppercase;
+  margin-top: var(--heading-optical-trim);
 }
 
 .section-heading--red {

@@ -7,7 +7,7 @@
    PAGE HEADING
    ============================================================ */
 .listings-header {
-  padding: var(--space-xl) var(--space-lg) 58px;
+  padding: var(--space-xl) var(--space-lg) var(--space-xl);
   text-align: center;
 }
 
@@ -115,17 +115,21 @@
   }
 }
 
-/* ≤1024px — tablet: scale heading gap back toward space-lg */
+/* ≤1024px — tablet: scale heading gap (top + bottom in lockstep) to space-lg */
 @media (max-width: 1024px) {
   .listings-header {
+    padding-top: var(--space-lg);
     padding-bottom: var(--space-lg);
   }
 }
 
-/* ≤768px — match header space-md inset */
+/* ≤768px — match header space-md inset; keep top/bottom gap at space-lg
+   (matches the other pages' mobile rhythm — space-md read as too tight) */
 @media (max-width: 768px) {
   .listings-header {
-    padding: 48px var(--space-md) var(--space-md);
+    padding-top: var(--space-lg);
+    padding-bottom: var(--space-lg);
+    padding-inline: var(--space-md);
   }
 
   .listings-grid {
@@ -140,10 +144,11 @@
   }
 }
 
-/* ≤375px — match header space-sm inset */
+/* ≤375px — match header space-sm inset; top/bottom gap stays space-lg
+   (inherited from the ≤768 rule above) */
 @media (max-width: 375px) {
   .listings-header {
-    padding: 40px var(--space-sm) var(--space-sm);
+    padding-inline: var(--space-sm);
   }
 
   .listings-grid {

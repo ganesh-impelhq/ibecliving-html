@@ -18,7 +18,7 @@
 .legal-header {
   text-align: center;
   padding-inline: var(--space-lg);
-  margin-bottom: 147px; /* Figma-exact: divider bottom (333px) to content top (480px) */
+  margin-bottom: var(--space-xl); /* matches .legal-section's header→title padding-top */
 }
 
 .legal-header .section-heading {
@@ -26,10 +26,13 @@
 }
 
 /* terms.html has an extra centered subheading between the divider
-   and the content — divider→subheading (53px) + subheading→content
-   (97px) replaces the plain 147px gap used when there's no subheading */
+   and the content — it reads as the first piece of content, so
+   divider→subheading is the gap that must match .legal-section's
+   header→title padding-top. subheading→content is a separate, fixed
+   "label hugging its content" gap (like .section-heading's own
+   margin-bottom above), not part of that equalized pair. */
 .legal-header--with-subheading {
-  margin-bottom: 53px;
+  margin-bottom: var(--space-xl);
 }
 
 .legal-subheading {
@@ -38,7 +41,7 @@
   color: var(--color-text-dark);
   text-align: center;
   padding-inline: var(--space-lg);
-  margin-bottom: 97px;
+  margin-bottom: var(--space-lg);
 }
 
 /* ============================================================
@@ -133,13 +136,12 @@
   }
 
   .legal-header--with-subheading {
-    margin-bottom: var(--space-md);
+    margin-bottom: var(--space-lg);
   }
 
   .legal-subheading {
     font-size: var(--text-nav);
     padding-inline: var(--space-md);
-    margin-bottom: var(--space-lg);
   }
 
   .legal-content {
