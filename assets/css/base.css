@@ -19,13 +19,16 @@
   /* --- Typography --- */
   --font-primary: 'Lato', sans-serif;
 
-  /* Font sizes (px, matching Figma exactly) */
-  --text-footer:   18px;
-  --text-nav:      24px;
-  --text-body:     25px;
-  --text-card:     28px;
-  --text-sub:      36px;
-  --text-heading:  60px;
+  /* Font sizes (px). Desktop/laptop/tablet values tuned down from the
+     original Figma-exact pixels per UAT feedback that they read too
+     large — mobile's own scale below was already in a comfortable
+     range and is the reference point these were tuned against. */
+  --text-footer:   16px;
+  --text-nav:      18px;
+  --text-body:     18px;
+  --text-card:     18px;
+  --text-sub:      24px;
+  --text-heading:  42px;
 
   /* .section-heading optical trim: at line-height 1.1, uppercase glyph
      ink sits measurably below the line box's top edge (measured via
@@ -161,40 +164,22 @@ button {
   white-space: nowrap;
 }
 
-/* 4-card layout: progressive reduction as cards narrow (1025–1920px) */
-@media (max-width: 1600px) {
-  :root {
-    --text-card: 22px;
-  }
-}
-
-@media (max-width: 1400px) {
-  :root {
-    --text-card: 20px;
-  }
-}
-
-@media (max-width: 1200px) {
-  :root {
-    --text-card: 17px;
-  }
-}
+/* --text-card no longer needs to shrink as cards narrow (1025–1920px):
+   the new 18px base already equals the old narrow-1-card mobile value
+   below, so it has enough headroom at every card width without a
+   progressive reduction. Verified against the narrowest (4-col,
+   ≤1200px) card width in the browser — see conversation notes. */
 
 @media (max-width: 1024px) {
   :root {
     --header-height: 80px;
-    --text-card:     24px; /* 2-card layout resets: cards double in width */
   }
 }
 
 @media (max-width: 768px) {
   :root {
     --text-heading: 36px;
-    --text-sub:     24px;
     --text-body:    17px;
-    --text-card:    20px;
-    --text-nav:     18px;
-    --text-footer:  16px; /* keep smaller than --text-body (17px) at this breakpoint */
     --heading-optical-trim: -8.8px;
   }
 }
@@ -204,6 +189,5 @@ button {
     --text-heading: 28px;
     --text-sub:     20px;
     --heading-optical-trim: -6.4px;
-    --text-card:    18px; /* narrow 1-card: prevent address wrapping */
   }
 }

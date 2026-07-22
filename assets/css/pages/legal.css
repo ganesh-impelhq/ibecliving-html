@@ -36,7 +36,7 @@
 }
 
 .legal-subheading {
-  font-size: 32px;
+  font-size: var(--text-sub);
   font-weight: 400;
   color: var(--color-text-dark);
   text-align: center;

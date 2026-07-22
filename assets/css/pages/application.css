@@ -20,7 +20,7 @@
 }
 
 .app-section__intro {
-  font-size: var(--text-sub);
+  font-size: var(--text-body);
   font-weight: 400;
   color: var(--color-text-dark);
   line-height: 1.5;
@@ -46,7 +46,7 @@
   background-color: var(--color-red);
   color: var(--color-white);
   font-family: var(--font-primary);
-  font-size: var(--text-nav);
+  font-size: var(--text-footer);
   font-weight: 700;
   text-transform: uppercase;
   text-decoration: none;
@@ -196,7 +196,7 @@
    the full-height divider line / chevron on the right. */
 .accordion__body {
   padding: 0 80px 22px 22px;
-  font-size: 22px;
+  font-size: var(--text-nav);
   font-weight: 400;
   color: var(--color-text-gray);
   line-height: 1.6;
@@ -249,10 +249,6 @@
 
   .app-section--leasing {
     padding-bottom: var(--space-xl);
-  }
-
-  .app-section__intro {
-    font-size: var(--text-sub);
   }
 
   .accordion {

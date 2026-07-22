@@ -159,7 +159,7 @@
 }
 
 .site-footer__col-heading {
-  font-size: var(--text-nav);
+  font-size: var(--text-footer);
   font-weight: 400;
   color: var(--color-text-med);
   line-height: 1.2;
@@ -273,7 +273,8 @@
   }
 }
 
-/* ≤1400px — laptop: reduce font + gap further, tighten footer */
+/* ≤1400px — laptop: reduce gap further, tighten footer (font-size no
+   longer needs to shrink here — the 18px base is already compact) */
 @media (max-width: 1400px) {
   .site-header__logo {
     width: 260px;
@@ -284,7 +285,6 @@
   }
 
   .site-nav__link {
-    font-size: 20px;
     padding: 8px 8px;
   }
 
@@ -293,7 +293,7 @@
   }
 }
 
-/* ≤1200px — small desktop: smallest nav before hamburger, footer 2-col */
+/* ≤1200px — small desktop: tightest nav spacing before hamburger, footer 2-col */
 @media (max-width: 1200px) {
   .site-header__logo {
     width: 200px;
@@ -304,7 +304,6 @@
   }
 
   .site-nav__link {
-    font-size: 18px;
     padding: 6px 8px;
   }
 

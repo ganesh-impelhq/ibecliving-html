@@ -75,7 +75,7 @@
 }
 
 .contact-info__city {
-  font-size: var(--text-card);
+  font-size: var(--text-footer);
   font-weight: 700;
   color: var(--color-text-dark);
   text-transform: uppercase;
@@ -83,7 +83,7 @@
 }
 
 .contact-info__details {
-  font-size: var(--text-card);
+  font-size: var(--text-footer);
   font-weight: 400;
   color: var(--color-text-med);
   line-height: 1.6;
@@ -91,7 +91,7 @@
 
 .contact-info__email {
   display: block;
-  font-size: var(--text-card);
+  font-size: var(--text-footer);
   font-weight: 400;
   color: var(--color-text-med);
 }

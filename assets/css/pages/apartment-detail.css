@@ -21,7 +21,7 @@
 }
 
 .apt-title-bar__heading {
-  font-size: var(--text-heading);   /* 60px */
+  font-size: var(--text-heading);
   font-weight: 300;
   color: var(--color-red);
   line-height: 1.1;
@@ -31,7 +31,7 @@
   flex-shrink: 0;
   background-color: var(--color-red);
   color: var(--color-white);
-  font-size: var(--text-card);      /* 28px */
+  font-size: calc(var(--text-card) + 2px); /* slightly larger than card text for emphasis */
   font-weight: 900;
   line-height: 1;
   padding: 22px var(--space-md);
@@ -140,14 +140,14 @@
 }
 
 .apt-info__street {
-  font-size: var(--text-sub);       /* 36px */
+  font-size: var(--text-sub);
   font-weight: 400;
   color: var(--color-text-dark);
   line-height: 1.2;
 }
 
 .apt-info__neighborhood {
-  font-size: var(--text-card);      /* 28px */
+  font-size: var(--text-card);
   font-weight: 700;
   font-style: italic;
   color: var(--color-text-dark);
@@ -162,7 +162,7 @@
   padding: 14px 0;
   border: 1px solid var(--color-bg-light);
   border-radius: 3px;
-  font-size: var(--text-nav);       /* 24px */
+  font-size: var(--text-nav);
   font-weight: 700;
   color: var(--color-text-gray);
 }
@@ -189,7 +189,7 @@
    ============================================================ */
 .apt-description {
   max-width: 880px;
-  font-size: var(--text-nav);       /* 24px */
+  font-size: var(--text-nav);
   font-weight: 400;
   color: var(--color-text-dark);
   line-height: 1.6;
@@ -211,7 +211,7 @@
   display: flex;
   align-items: center;
   gap: var(--space-sm);
-  font-size: var(--text-footer);    /* 18px */
+  font-size: var(--text-footer);
   font-weight: 700;
   color: var(--color-text-dark);
   line-height: 1.3;
@@ -242,7 +242,7 @@
 
 .apt-section__head .section-heading {
   text-align: center;
-  font-size: var(--text-sub);       /* 36px */
+  font-size: var(--text-sub);
   font-weight: 300;
   text-transform: uppercase;
 }
@@ -274,7 +274,7 @@
   gap: var(--space-sm);
   padding-bottom: var(--space-sm);
   border-bottom: 1px solid var(--color-bg-light);
-  font-size: var(--text-nav);       /* 24px */
+  font-size: var(--text-nav);
   font-weight: 400;
   color: var(--color-text-dark);
 }
@@ -301,7 +301,7 @@
 }
 
 .apt-neighborhood p {
-  font-size: var(--text-nav);       /* 24px */
+  font-size: var(--text-nav);
   font-weight: 400;
   color: var(--color-text-dark);
   line-height: 1.6;

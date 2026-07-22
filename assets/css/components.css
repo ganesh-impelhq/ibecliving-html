@@ -10,7 +10,7 @@
   align-items: center;
   justify-content: center;
   font-family: var(--font-primary);
-  font-size: var(--text-nav);
+  font-size: var(--text-footer);
   font-weight: 400;
   text-transform: uppercase;
   text-decoration: none;
@@ -550,7 +550,6 @@
   }
 
   .btn {
-    font-size: 16px;
     padding: 12px 20px;
   }
 
