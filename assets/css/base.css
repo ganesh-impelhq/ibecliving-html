@@ -50,7 +50,7 @@
   /* --- Layout --- */
   --container-max:   1920px;
   --container-inner: 1488px;
-  --header-height:   157px;
+  --header-height:   130px; /* trimmed from 157px to match the smaller nav/logo scale */
 }
 
 /* --- Reset --- */

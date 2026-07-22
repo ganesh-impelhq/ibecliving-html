@@ -52,7 +52,7 @@
 .site-logo-img {
   display: block;
   width: 100%;
-  max-width: 336px;
+  max-width: 270px; /* trimmed from 336px to balance against the smaller nav text */
   height: auto;
 }
 
