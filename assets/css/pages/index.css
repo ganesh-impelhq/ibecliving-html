@@ -197,7 +197,7 @@
   .section-history__inner {
     grid-template-columns: 1fr 1fr;
     max-width: 100%;
-    gap: var(--space-xl);
+    gap: 36px; /* match the 1920px column gap instead of jumping to --space-xl */
   }
 
   .section-history__image {
