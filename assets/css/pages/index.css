@@ -11,7 +11,12 @@
 .hero {
   position: relative;
   width: 100%;
-  height: 1280px;
+  /* Was 1280px (Figma-exact), which pushed the carousel's bottom edge to
+     ~1089px — below the visible area on most real browser windows at this
+     width (browser chrome typically leaves well under 1000px of page
+     height even on a 1080p screen). Matches the ≤1600px tier instead so
+     the whole carousel stays visible without scrolling. */
+  height: 850px;
   overflow: hidden;
   background-color: var(--color-bg-light);
   margin-top: calc(-1 * var(--header-height));
@@ -38,9 +43,16 @@
      card-width = (100vw - 2×46px - 3×32px) / 4
      image-center = card-width / 2 ≈ 12.5vw - 24px
    ============================================================ */
+/* Vertically centered between the visible top of the hero (below the
+   sticky header) and the hero's own bottom edge, via top:50%-of-that-
+   region + translateY(-50%) — unlike the "auto margins" trick, this
+   works with an auto/fluid content height, so the gap above and below
+   the cards stays equal at every width automatically as card height
+   changes, rather than only balancing at one specific width. */
 .hero__carousel {
   position: absolute;
-  bottom: 15%;
+  top: calc(var(--header-height) + (100% - var(--header-height)) / 2);
+  transform: translateY(-50%);
   left: var(--space-lg);
   right: var(--space-lg);
   display: flex;
@@ -168,11 +180,13 @@
   flex-shrink: 0;
 }
 
+/* Slightly taller than the top image's 383px (but well short of its old
+   509px crop) to close most of the remaining gap to the right column's
+   text, which runs a bit longer than the left column's. */
 .section-history__image--bottom {
   margin-top: 36px;
   margin-bottom: 0;
-  height: auto;
-  aspect-ratio: 573 / 509;
+  height: 430px;
 }
 
 /* ============================================================
@@ -181,10 +195,6 @@
 
 /* ≤1600px — large desktop */
 @media (max-width: 1600px) {
-  .hero {
-    height: 850px;
-  }
-
   .hero__cards {
     gap: 24px;
   }
@@ -208,7 +218,8 @@
   }
 
   .section-history__image--bottom {
-    aspect-ratio: 573 / 509;
+    height: auto;
+    aspect-ratio: 573 / 430;
   }
 }
 
@@ -234,7 +245,7 @@
 
   .hero__carousel {
     top: calc(var(--header-height) + var(--space-md));
-    bottom: auto;
+    transform: none;
   }
 
   .hero__cards {
@@ -267,6 +278,10 @@
 
   .section-history__image--bottom {
     margin-top: 0;
+    /* Stacked mobile layout: restore this image's own taller crop
+       instead of matching the top image's shorter one. */
+    height: auto;
+    aspect-ratio: 573 / 509;
   }
 
   .section-about {
